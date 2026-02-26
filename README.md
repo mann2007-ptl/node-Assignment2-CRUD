@@ -276,7 +276,7 @@ You can test all APIs using the Postman documentation link below:
 
 # 👨‍💻 Author
 
-Assignment-2  
+Mann Patel  
 Node.js + Express Practice Project
 
 ---
